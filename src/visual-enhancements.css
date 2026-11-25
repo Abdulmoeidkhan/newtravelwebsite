@@ -1,0 +1,447 @@
+/* Visual Enhancements for Rihla Travel - Premium polish without layout changes */
+
+/* ===== HERO SECTION - Cinematic depth & parallax ===== */
+.hero-section {
+  overflow: hidden;
+}
+
+.hero-image {
+  transition: transform 8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-section:hover .hero-image {
+  transform: scale(1.05);
+}
+
+.hero-content {
+  animation: hero-entrance 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  opacity: 0;
+}
+
+@keyframes hero-entrance {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.hero-copy h1 {
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hero-button {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(178, 134, 24, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-button:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+  transform: translateX(-100%);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(178, 134, 24, 0.3), 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.hero-button:hover:before {
+  transform: translateX(100%);
+}
+
+/* ===== PACKAGE CARDS - 3D tilt, depth, smooth hover ===== */
+.package-card {
+  position: relative;
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.package-card:hover {
+  transform: translateY(-8px) rotateX(2deg);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.06);
+}
+
+.package-card:before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 9px;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(178, 134, 24, 0.1), transparent);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.package-card:hover:before {
+  opacity: 1;
+}
+
+.package-image img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.package-card:hover .package-image img {
+  transform: scale(1.08);
+}
+
+.package-badge {
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  animation: badge-float 3s ease-in-out infinite;
+}
+
+@keyframes badge-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* ===== BUTTONS - Elegant gold effects & depth ===== */
+.button-primary {
+  position: relative;
+  box-shadow: 0 4px 12px rgba(178, 134, 24, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+
+.button-primary:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), transparent 60%);
+  transform: translateX(-100%) skewX(-15deg);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.button-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(178, 134, 24, 0.3), 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button-primary:hover:before {
+  transform: translateX(100%) skewX(-15deg);
+}
+
+.button-outline {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.button-outline:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: rgba(178, 134, 24, 0.2);
+}
+
+.detail-button {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+}
+
+.detail-button:hover {
+  transform: translateX(2px);
+  box-shadow: 0 2px 8px rgba(178, 134, 24, 0.15);
+}
+
+/* ===== SERVICE CARDS - Enhanced depth ===== */
+.service-card {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08), 0 4px 8px rgba(0, 0, 0, 0.04);
+  border-color: rgba(178, 134, 24, 0.2);
+}
+
+.service-icon {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.1) rotate(5deg);
+  background: rgba(178, 134, 24, 0.15);
+}
+
+/* ===== REVIEW CARDS - Premium shadows & hover ===== */
+.review-card {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08), 0 6px 12px rgba(0, 0, 0, 0.04);
+}
+
+.review-card:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #B28618, #D4A843);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.review-card:hover:before {
+  opacity: 1;
+}
+
+/* ===== VIDEO CARDS - YouTube Shorts depth ===== */
+.short-card {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.short-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25), 0 6px 12px rgba(0, 0, 0, 0.15);
+  border-color: rgba(178, 134, 24, 0.3);
+}
+
+.short-play {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.short-poster:hover .short-play {
+  transform: translate(-50%, -50%) scale(1.1);
+  background: #FFFFFF;
+}
+
+/* ===== INQUIRY FORM - Refined depth ===== */
+.inquiry-form {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15), 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.inquiry-form input:focus,
+.inquiry-form select:focus,
+.inquiry-form textarea:focus {
+  border-color: #B28618;
+  box-shadow: 0 0 0 3px rgba(178, 134, 24, 0.1);
+  transform: translateY(-1px);
+  transition: all 0.2s;
+}
+
+/* ===== ASSURANCE STRIP - Subtle entrance ===== */
+.assurance-strip > div {
+  opacity: 0;
+  animation: fade-in-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.assurance-strip > div:nth-child(1) { animation-delay: 0.1s; }
+.assurance-strip > div:nth-child(2) { animation-delay: 0.2s; }
+.assurance-strip > div:nth-child(3) { animation-delay: 0.3s; }
+.assurance-strip > div:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TYPOGRAPHY - Enhanced hierarchy ===== */
+h2 {
+  letter-spacing: -0.02em;
+}
+
+.eyebrow {
+  position: relative;
+  display: inline-block;
+}
+
+.eyebrow:after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: #B28618;
+  opacity: 0.5;
+}
+
+/* ===== BORDERS & SHADOWS - Refined consistency ===== */
+.navbar {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.package-search {
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* ===== ICON BUTTONS - Polished interactions ===== */
+.icon-button {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.icon-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: rgba(178, 134, 24, 0.3);
+}
+
+.icon-button:active {
+  transform: translateY(0);
+}
+
+/* ===== WHATSAPP BUTTON - Enhanced prominence ===== */
+.whatsapp-button {
+  box-shadow: 0 6px 24px rgba(5, 46, 22, 0.25), 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.whatsapp-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(5, 46, 22, 0.35), 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== SPECIAL PACKAGES - Enhanced cards ===== */
+.special-card {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.special-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08), 0 6px 12px rgba(0, 0, 0, 0.04);
+}
+
+.special-card img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.special-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== HAJJ SECTION - Refined depth ===== */
+.hajj-section {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.hajj-section img {
+  transition: transform 8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hajj-section:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== TEXT LINKS - Polished hover ===== */
+.text-link {
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  position: relative;
+}
+
+.text-link:after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.text-link:hover:after {
+  width: 100%;
+}
+
+/* ===== FOOTER - Subtle sophistication ===== */
+.footer {
+  border-top-color: rgba(178, 134, 24, 0.3);
+}
+
+/* ===== IMAGE DEPTH - Consistent treatment ===== */
+.service-photo {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.service-photo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.accommodation-card {
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.accommodation-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08), 0 6px 12px rgba(0, 0, 0, 0.04);
+}
+
+.accommodation-card img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.accommodation-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== DIALOGS - Premium presentation ===== */
+.package-dialog {
+  animation: dialog-entrance 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes dialog-entrance {
+  from { opacity: 0; transform: translate(-50%, -48%) scale(0.96); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+.dialog-overlay {
+  animation: fade-in 0.2s ease-out;
+}
+
+/* ===== MOBILE REFINEMENTS ===== */
+@media (max-width: 767px) {
+  .package-card:hover {
+    transform: translateY(-6px) rotateX(0);
+  }
+
+  .hero-section:hover .hero-image {
+    transform: scale(1.02);
+  }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+
+  .package-card:hover,
+  .service-card:hover,
+  .review-card:hover,
+  .special-card:hover,
+  .accommodation-card:hover {
+    transform: none !important;
+  }
+
+  .hero-section:hover .hero-image,
+  .package-card:hover .package-image img,
+  .special-card:hover img,
+  .accommodation-card:hover img {
+    transform: none !important;
+  }
+}

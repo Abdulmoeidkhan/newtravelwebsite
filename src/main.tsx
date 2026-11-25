@@ -5,4 +5,5 @@ import './styles.css';
 import './extended.css';
 import './reference-layout.css';
 import './google-reviews.css';
+import './visual-enhancements.css';
 ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
