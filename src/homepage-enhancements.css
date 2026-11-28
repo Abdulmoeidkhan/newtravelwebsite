@@ -1,0 +1,562 @@
+/* Phase 2 Homepage Enhancements - Premium Styling */
+
+/* Hero Section Enhancements */
+.hero-cta-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button-secondary {
+  background: transparent;
+  color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+  min-height: 46px;
+  border-radius: 4px;
+  padding: 13px 23px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.button-secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Introduction Section */
+.introduction-section {
+  background: #F8FAFC;
+  text-align: center;
+}
+
+.intro-content {
+  max-width: 800px;
+  margin: 0 auto 48px;
+}
+
+.intro-lead {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #475569;
+  margin-top: 16px;
+}
+
+.intro-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.intro-feature-card {
+  background: #FFFFFF;
+  padding: 32px 24px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  transition: all 0.3s ease;
+}
+
+.intro-feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.intro-feature-icon {
+  color: #B28618;
+  margin-bottom: 16px;
+}
+
+.intro-feature-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.intro-feature-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #64748B;
+}
+
+/* International Tours Section */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.destination-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+  border-color: #B28618;
+}
+
+.destination-content {
+  flex: 1;
+}
+
+.destination-card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+.destination-tagline {
+  font-size: 14px;
+  color: #B28618;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.destination-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+.destination-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.destination-highlights li {
+  font-size: 15px;
+  color: #64748B;
+  padding: 6px 0;
+}
+
+.destination-cta {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+/* Domestic Tours Section */
+.domestic-tours-section {
+  background: #F8FAFC;
+}
+
+.domestic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.domestic-card {
+  background: #FFFFFF;
+  padding: 36px 28px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.domestic-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.domestic-icon {
+  color: #B28618;
+  margin: 0 auto 20px;
+}
+
+.domestic-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.domestic-regions {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+
+.domestic-regions li {
+  font-size: 15px;
+  color: #475569;
+  padding: 4px 0;
+}
+
+.domestic-season {
+  font-size: 14px;
+  color: #B28618;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.domestic-cta {
+  text-align: center;
+  margin-top: 48px;
+}
+
+.domestic-cta p {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+/* Visa & Flights Section */
+.visa-flights-section {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+  color: #FFFFFF;
+}
+
+.visa-flights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.service-feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 36px;
+  transition: all 0.3s ease;
+}
+
+.service-feature-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-4px);
+}
+
+.service-feature-icon-wrap {
+  color: #B28618;
+  margin-bottom: 24px;
+}
+
+.service-feature-card h3 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+.service-feature-card > p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #CBD5E1;
+  margin-bottom: 20px;
+}
+
+.service-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 24px;
+}
+
+.service-feature-list li {
+  font-size: 15px;
+  color: #E2E8F0;
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+}
+
+.service-feature-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #B28618;
+  font-weight: bold;
+}
+
+.service-feature-card .text-link {
+  color: #B28618;
+}
+
+.service-feature-card .text-link:hover {
+  color: #D4A23A;
+}
+
+/* Travel Guides Section */
+.travel-guides-section {
+  background: #F8FAFC;
+}
+
+.guides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.guide-card {
+  background: #FFFFFF;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  transition: all 0.3s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: #B28618;
+}
+
+.guide-icon {
+  color: #B28618;
+  margin-bottom: 20px;
+}
+
+.guide-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.guide-card > p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+.guide-topics {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 20px;
+}
+
+.guide-topics li {
+  font-size: 14px;
+  color: #64748B;
+  padding: 6px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.guide-topics li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #B28618;
+}
+
+.guides-cta {
+  text-align: center;
+  margin-top: 48px;
+  padding: 32px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 2px dashed #E2E8F0;
+}
+
+.guides-cta p {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+/* FAQ Section */
+.faq-section {
+  background: #FFFFFF;
+}
+
+.faq-container {
+  max-width: 900px;
+  margin: 40px auto 0;
+}
+
+.faq-item {
+  border-bottom: 1px solid #E2E8F0;
+  padding: 24px 0;
+}
+
+.faq-item:first-child {
+  border-top: 1px solid #E2E8F0;
+}
+
+.faq-item summary {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  transition: color 0.3s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary:hover {
+  color: #B28618;
+}
+
+.faq-icon {
+  color: #B28618;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-item p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+  margin-top: 16px;
+  padding-right: 36px;
+}
+
+.faq-footer {
+  text-align: center;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 2px solid #E2E8F0;
+}
+
+.faq-footer p {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+/* Final CTA Section */
+.final-cta-section {
+  background: linear-gradient(135deg, #B28618 0%, #8B6914 100%);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.final-cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.final-cta-content h2 {
+  color: #FFFFFF;
+  font-size: clamp(32px, 4vw, 42px);
+  margin-bottom: 20px;
+}
+
+.final-cta-content p {
+  color: #FFFFFF;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  opacity: 0.95;
+}
+
+.final-cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.final-cta-section .button-primary {
+  background: #000000;
+  color: #FFFFFF;
+}
+
+.final-cta-section .button-primary:hover {
+  background: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+.final-cta-section .button-secondary {
+  background: transparent;
+  color: #FFFFFF;
+  border: 2px solid #FFFFFF;
+}
+
+.final-cta-section .button-secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-cta-group,
+  .final-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .intro-features {
+    grid-template-columns: 1fr;
+  }
+
+  .destinations-grid,
+  .domestic-grid,
+  .guides-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .visa-flights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-item summary {
+    font-size: 16px;
+  }
+
+  .faq-item p {
+    padding-right: 0;
+  }
+}
+
+/* Animation Enhancements with Reduced Motion Support */
+@media (prefers-reduced-motion: no-preference) {
+  .destination-card,
+  .domestic-card,
+  .guide-card,
+  .intro-feature-card,
+  .service-feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .button-primary,
+  .button-secondary {
+    transition: all 0.3s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destination-card:hover,
+  .domestic-card:hover,
+  .guide-card:hover,
+  .intro-feature-card:hover,
+  .service-feature-card:hover,
+  .button-primary:hover,
+  .button-secondary:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,554 @@
+/* Guide pages (Umrah / Hajj) — premium Rihla styling.
+   Base styles for the shared PageHero / PageCTA components plus guide-specific
+   content styling. Brand palette: gold #B28618, black #000000, white #FFFFFF. */
+
+:root {
+  --rihla-gold: #B28618;
+  --rihla-gold-dark: #8B6914;
+  --rihla-black: #000000;
+  --rihla-white: #FFFFFF;
+  --rihla-ink: #0F172A;
+  --rihla-muted: #64748B;
+  --rihla-paper: #FFFFFF;
+  --rihla-canvas: #FCF8F0;
+  --rihla-border: #E5DECE;
+  --rihla-shadow: 0 20px 40px -8px rgba(0, 0, 0, 0.16), 0 8px 16px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- PageHero (shared component) ---------- */
+.page-hero {
+  background:
+    radial-gradient(120% 140% at 85% 15%, rgba(178, 134, 24, 0.18) 0%, transparent 55%),
+    #000000;
+  color: #fff;
+  border-bottom: 4px solid var(--rihla-gold);
+}
+.page-hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(240px, 0.9fr);
+  align-items: center;
+  gap: 56px;
+  min-height: 380px;
+  padding-block: 80px 64px;
+}
+.page-hero-content .eyebrow {
+  color: #b28618;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.page-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -1px;
+  color: #ffffff;
+  margin: 0;
+}
+.page-hero-content > p {
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  max-width: 620px;
+}
+.page-hero-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--rihla-shadow), 0 0 0 1px rgba(178, 134, 24, 0.25);
+}
+.page-hero-media img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+.page-hero-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(0, 0, 0, 0.4) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* ---------- Page content ---------- */
+.page-content {
+  background: #ffffff;
+  color: #334155;
+}
+.guide-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-block: 64px 32px;
+  font-size: 16px;
+  line-height: 1.85;
+}
+.guide-main > p {
+  color: #475569;
+}
+
+/* Breadcrumbs */
+.guide-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #94a3b8;
+  margin-bottom: 32px;
+}
+.guide-breadcrumbs a {
+  color: #b28618;
+  text-decoration: none;
+  font-weight: 500;
+}
+.guide-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+.guide-breadcrumbs .separator {
+  color: #cbd5e1;
+}
+.guide-breadcrumbs .current {
+  color: #000000;
+  font-weight: 700;
+}
+
+/* Table of contents */
+.guide-toc {
+  background: #fbfaf5;
+  border: 1px solid #efe1c2;
+  border-left: 4px solid #b28618;
+  border-radius: 12px;
+  padding: 26px 30px;
+  margin: 32px 0 48px;
+}
+.guide-toc h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #b28618;
+  text-transform: uppercase;
+  margin: 0 0 18px;
+}
+.guide-toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px 28px;
+}
+.guide-toc a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 0;
+  font-size: 15px;
+  color: #0f172a;
+  text-decoration: none;
+  transition: color 0.2s ease, gap 0.2s ease;
+}
+.guide-toc a:hover {
+  color: #b28618;
+  gap: 14px;
+}
+.guide-toc .toc-num {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #b28618;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.guide-toc .toc-num.toc-num-plain {
+  background: transparent;
+  color: #b28618;
+  border: 1px solid #d8b255;
+  font-size: 15px;
+}
+
+/* Section headings inside the guide body */
+.guide-section {
+  margin-top: 64px;
+}
+.guide-section > h2 {
+  font-family: 'Playfair Display', serif;
+  color: #000000;
+  font-size: clamp(28px, 3vw, 36px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 16px;
+  letter-spacing: -0.5px;
+}
+.guide-section > h2::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 4px;
+  background: #b28618;
+  margin-top: 16px;
+  border-radius: 2px;
+}
+
+/* Step cards */
+.guide-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  margin-top: 26px;
+}
+.guide-step {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #eae4d4;
+  border-radius: 14px;
+  padding: 32px 34px 28px;
+  overflow: hidden;
+  scroll-margin-top: 140px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.guide-step:hover {
+  border-color: #d8b255;
+  box-shadow: var(--rihla-shadow);
+}
+.guide-step::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #b28618;
+  opacity: 0.95;
+}
+.guide-step-head {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+.guide-step-num {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #000000;
+  color: #d4a843;
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 5px #f3e6c4;
+}
+.guide-step h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(20px, 2.2vw, 24px);
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+  line-height: 1.3;
+}
+.guide-step p {
+  margin-top: 10px;
+  color: #475569;
+}
+
+/* Dua blocks */
+.guide-dua {
+  margin-top: 22px;
+  border: 1px solid #efe1c2;
+  background: #fbfaf5;
+  border-left: 4px solid #b28618;
+  border-radius: 12px;
+  padding: 22px 26px;
+}
+.guide-dua + .guide-dua {
+  margin-top: 16px;
+}
+.guide-dua-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #8b6914;
+  margin-bottom: 12px;
+}
+.guide-dua-arabic {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Traditional Arabic', 'Scheherazade New', 'Amiri', serif;
+  font-size: clamp(24px, 3vw, 30px);
+  line-height: 2.2;
+  color: #000000;
+}
+.guide-dua-arabic:empty,
+.guide-dua-arabic[data-missing] {
+  display: none;
+}
+.guide-dua-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 6px 18px;
+  margin-top: 16px;
+  font-size: 15px;
+}
+.guide-dua-row .label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #94a3b8;
+  padding-top: 2px;
+}
+.guide-dua-row .translit {
+  font-style: italic;
+  color: #334155;
+}
+.guide-dua-row .translation {
+  color: #475569;
+}
+.guide-flag-note {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #6f5210;
+  background: #fdf6e3;
+  border-left: 3px solid #d8b255;
+  padding: 11px 16px;
+  border-radius: 0 8px 8px 0;
+}
+.guide-flag-note strong {
+  color: #5c400f;
+}
+
+/* External references */
+.guide-refs {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+.guide-refs a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 15px;
+  color: #8b6914;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+.guide-refs a:hover {
+  color: #b28618;
+}
+.guide-refs-note {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* FAQ */
+.guide-faq-list {
+  margin-top: 24px;
+  display: grid;
+  gap: 12px;
+}
+.guide-faq-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+  padding: 18px 22px;
+}
+.guide-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 16px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.guide-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.guide-faq-item summary svg {
+  flex-shrink: 0;
+  color: #b28618;
+  transition: transform 0.2s ease;
+}
+.guide-faq-item[open] summary svg {
+  transform: rotate(180deg);
+}
+.guide-faq-item p {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #475569;
+}
+.guide-faq-note {
+  margin-top: 16px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #6f5210;
+  background: #fdf6e3;
+  border-left: 3px solid #d8b255;
+  padding: 11px 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Related guides */
+.guide-related-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+.guide-related-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #eae4d4;
+  border-radius: 12px;
+  padding: 22px;
+  text-decoration: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+.guide-related-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--rihla-shadow);
+  border-color: #b28618;
+}
+.guide-related-card .eyebrow {
+  color: #b28618;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.guide-related-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+}
+.guide-related-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+/* Packages / resource line */
+.guide-resource-line {
+  margin-top: 40px;
+  background: #000000;
+  border-radius: 14px;
+  padding: 28px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--rihla-shadow);
+}
+.guide-resource-line p {
+  color: #e2e8f0;
+  font-size: 15px;
+}
+
+/* ---------- PageCTA (shared component) ---------- */
+.page-cta {
+  background: #000000;
+  color: #fff;
+  margin-top: 64px;
+  border-top: 4px solid var(--rihla-gold);
+}
+.page-cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-block: 64px;
+}
+.page-cta-content h2 {
+  color: #ffffff;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 3vw, 36px);
+  margin-bottom: 10px;
+}
+.page-cta-content p {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 520px;
+}
+.page-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.page-cta-buttons .button {
+  white-space: nowrap;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 900px) {
+  .page-hero-content {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    min-height: 0;
+    padding-block: 56px 40px;
+  }
+  .page-hero-media {
+    order: -1;
+  }
+  .page-hero-media img {
+    height: 240px;
+  }
+  .guide-main {
+    padding-block: 48px 20px;
+  }
+  .guide-step {
+    padding: 26px 22px;
+  }
+  .guide-step-num {
+    width: 48px;
+    height: 48px;
+    font-size: 21px;
+  }
+  .guide-dua-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .guide-dua-row .label {
+    padding-top: 8px;
+  }
+  .page-cta-content {
+    padding-block: 50px;
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-toc {
+    padding: 20px 20px;
+  }
+  .guide-resource-line {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .guide-dua-arabic {
+    font-size: clamp(20px, 4vw, 24px);
+  }
+}
